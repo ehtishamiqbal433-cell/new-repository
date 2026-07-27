@@ -57,13 +57,17 @@ input[type="email"], input[type="password"], input[type="text"] {
   font-size: 1rem;
 }
 
+/* Explicitly enforce black text for policy boxes inside white cards */
+.card .policy-box, 
+.card .policy-box label, 
+.card .policy-box span,
 .policy-box {
   font-size: 0.85rem;
-  color: #444;
+  color: #000000 !important;
   margin-bottom: 1rem;
 }
 
-.policy-box a { color: #ff6b6b; }
+.policy-box a { color: #d64545 !important; }
 
 button {
   width: 100%;
@@ -87,15 +91,15 @@ button.danger { background-color: #d64545; width: auto; padding: 0.4rem 0.8rem; 
 
 .back-link { display: inline-block; margin-top: 1rem; color: #ff6b6b; text-decoration: none; }
 
-.policy-text p { margin-bottom: 1rem; color: #444; line-height: 1.6; }
+.policy-text p { margin-bottom: 1rem; color: #000000 !important; line-height: 1.6; }
 
 table { width: 100%; border-collapse: collapse; margin-bottom: 1.5rem; font-size: 0.9rem; }
 th, td { text-align: left; padding: 0.6rem; border-bottom: 1px solid #eee; }
-th { background: #f5f5f7; }
+th { background: #f5f5f7; color: #000000; }
 .status-active { color: #2a9d8f; font-weight: bold; }
 .status-deauthorized { color: #d64545; font-weight: bold; }
 
-/* Portfolio-specific */
+/* Portfolio-specific header */
 .site-header {
   display: flex;
   justify-content: space-between;
@@ -107,110 +111,3 @@ th { background: #f5f5f7; }
 .site-header .logo { color: #fff; font-weight: bold; font-size: 1.3rem; }
 .site-header nav a { color: #ccc; text-decoration: none; margin-left: 1.5rem; }
 .site-header nav a:hover { color: #ff6b6b; }
-
-.hero { text-align: center; padding: 4rem 2rem; color: #fff; }
-.hero h1 { color: #fff; font-size: 2.2rem; margin-bottom: 1rem; }
-.hero p { color: #ccc; max-width: 600px; margin: 0 auto 1.5rem; }
-
-.project-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 1.5rem;
-  max-width: 1000px;
-  margin: 0 auto 3rem;
-  padding: 0 2rem;
-}
-
-.project-card {
-  background: #fff;
-  border-radius: 12px;
-  padding: 1.5rem;
-}
-
-.project-card h3 { color: #1a1a2e; margin-bottom: 0.5rem; }
-.project-card p { color: #555; font-size: 0.9rem; margin-bottom: 1rem; }
-.project-card .badge {
-  display: inline-block;
-  font-size: 0.75rem;
-  padding: 0.2rem 0.6rem;
-  border-radius: 999px;
-  background: #eee;
-  color: #666;
-  margin-bottom: 0.6rem;
-}
-.badge.live { background: #d1f2eb; color: #0e6655; }
-.badge.soon { background: #fdebd0; color: #9c640c; }
-
-.linkedin-btn {
-  display: inline-block;
-  background: #0a66c2;
-  color: #fff;
-  padding: 0.6rem 1.2rem;
-  border-radius: 6px;
-  text-decoration: none;
-  font-size: 0.9rem;
-}
-.linkedin-btn:hover { background: #004182; }
-
-/* Threat intel page - Custom text & red links */
-.feed-item {
-  background: #fff;
-  border-radius: 8px;
-  padding: 1rem;
-  margin-bottom: 0.8rem;
-  color: #000000 !important;
-}
-.feed-item a { 
-  color: #d64545 !important; 
-  font-weight: bold; 
-  text-decoration: none; 
-}
-.feed-item a:hover { 
-  color: #ff6b6b !important; 
-  text-decoration: underline; 
-}
-.feed-item .meta { 
-  color: #444444 !important; 
-  font-size: 0.85rem; 
-  margin-top: 0.3rem; 
-}
-
-/* Force contact form labels to white */
-.form-label, label {
-    color: #ffffff !important;
-}
-
-/* Force all form labels and policy acceptance text to pure white */
-label, 
-.form-label, 
-.policy-box, 
-.policy-box label, 
-.policy-box span, 
-.policy-box a {
-    color: #ffffff !important;
-}
-
-/* Ensure policy link highlights nicely on hover */
-.policy-box a:hover {
-    color: #ff8787 !important;
-    text-decoration: underline;
-}
-
-/* Force section headers to pure white */
-section h1, 
-section h2, 
-section h3, 
-.card h1, 
-.card h2, 
-.card h3,
-#architecture h2,
-#contact h2 {
-    color: #ffffff !important;
-}
-
-/* Set policy text color to black or dark tone for light cards */
-.card .policy-box, 
-.card .policy-box label, 
-.card .policy-box span {
-    color: #1a1a2e !important;
-}
