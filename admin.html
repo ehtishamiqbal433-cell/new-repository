@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper wide">
+
+    <div id="accessDenied" class="card hidden">
+      <h1>Access Denied</h1>
+      <p>This page is restricted to the site owner.</p>
+      <a href="index.html" class="back-link">&larr; Back to site</a>
+    </div>
+
+    <div id="adminPanel" class="card hidden">
+      <h1>Owner Dashboard</h1>
+      <p class="subtitle">Only you can see this page and take action here.</p>
+
+      <h2>Users</h2>
+      <table id="usersTable">
+        <thead>
+          <tr><th>Email</th><th>Role</th><th>Status</th><th>Joined</th><th>Action</th></tr>
+        </thead>
+        <tbody id="usersTableBody"></tbody>
+      </table>
+
+      <h2>Activity Log (owner-only, read-only)</h2>
+      <table id="logTable">
+        <thead>
+          <tr><th>Time</th><th>User</th><th>Action</th><th>Details</th></tr>
+        </thead>
+        <tbody id="logTableBody"></tbody>
+      </table>
+
+      <button id="signOutBtn" class="secondary">Log Out</button>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

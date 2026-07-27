@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign Up / Log In</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="wrapper">
+
+    <div class="tabs">
+      <button id="showSignup" class="tab active">Sign Up</button>
+      <button id="showLogin" class="tab">Log In</button>
+    </div>
+
+    <!-- ===== SIGN UP ===== -->
+    <div id="signupCard" class="card">
+      <h1>Create Account</h1>
+      <p class="subtitle">Your account will be registered in the database.</p>
+
+      <input type="email" id="signupEmail" placeholder="Email" required>
+      <input type="password" id="signupPassword" placeholder="Password (min 6 characters)" required>
+
+      <div class="policy-box">
+        <label>
+          <input type="checkbox" id="policyCheckbox">
+          I have read and accept the <a href="policy.html" target="_blank">Policy Statement</a>
+        </label>
+      </div>
+
+      <button id="signUpBtn" disabled>Create Account</button>
+      <p id="signupMessage" class="message"></p>
+    </div>
+
+    <!-- ===== LOG IN (OTP) ===== -->
+    <div id="loginCard" class="card hidden">
+      <h1>Log In</h1>
+      <p class="subtitle">A one-time code will be emailed to you every time you log in.</p>
+
+      <div id="loginStep1">
+        <input type="email" id="loginEmail" placeholder="Email" required>
+        <button id="sendCodeBtn">Send Login Code</button>
+      </div>
+
+      <div id="loginStep2" class="hidden">
+        <input type="text" id="otpCode" placeholder="6-digit code from your email" maxlength="6">
+        <button id="verifyCodeBtn">Verify & Log In</button>
+        <button id="resendCodeBtn" class="secondary">Resend Code</button>
+      </div>
+
+      <p id="loginMessage" class="message"></p>
+    </div>
+
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Threat Intelligence Dashboard</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">YourName</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="threat-intel.html">Threat Intel</a>
+      <a href="login.html">Log In</a>
+    </nav>
+  </header>
+
+  <div class="wrapper wide">
+    <div class="card">
+      <h1>Threat Intelligence Dashboard</h1>
+      <p class="subtitle">
+        Live data pulled directly from CISA and NVD. OWASP's Top 10 is a periodically-published
+        list rather than a live feed, and MITRE ATT&CK's full dataset is too large to load in a
+        browser tab — both are linked below instead.
+      </p>
+
+      <h2>CISA Known Exploited Vulnerabilities (live)</h2>
+      <div id="kevList">Loading...</div>
+
+      <h2>Recent CVEs from NVD (live)</h2>
+      <div id="cveList">Loading...</div>
+
+      <h2>Reference Frameworks</h2>
+      <div class="feed-item">
+        <a href="https://attack.mitre.org/" target="_blank">MITRE ATT&CK Knowledge Base</a>
+        <div class="meta">Adversary tactics & techniques based on real-world observations.</div>
+      </div>
+      <div class="feed-item">
+        <a href="https://owasp.org/www-project-top-ten/" target="_blank">OWASP Top 10</a>
+        <div class="meta">The most critical web application security risks.</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/threat-intel.js"></script>
+</body>
+</html>
