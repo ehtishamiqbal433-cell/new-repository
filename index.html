@@ -1,69 +1,83 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ehtisham Portfolio</title>
-  <link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muhammad Ehtisham Iqbal | Senior Server Administrator & Security Specialist</title>
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body class="bg-black text-light">
 
-  <header class="site-header">
-    <div class="logo">Ehtisham</div>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="threat-intel.html">Threat Intel</a>
-      <a href="login.html">Log In</a>
-    </nav>
-  </header>
-
-  <section class="hero">
-    <h1>Network Security Lab & Portfolio</h1>
-    <p>A hands-on platform for practicing network device configuration, exploring real-time threat intelligence, and showcasing security projects.</p>
-    <a href="#" id="linkedinShare" class="linkedin-btn" target="_blank">Share on LinkedIn</a>
-  </section>
-
-  <section class="project-grid">
-
-    <div class="project-card">
-      <span class="badge soon">Coming Soon</span>
-      <h3>Live Network Simulation Lab</h3>
-      <p>A browser-based CLI simulator for practicing router/switch configuration with step-by-step guided labs. No real hardware required.</p>
-    </div>
-
-    <div class="project-card">
-      <span class="badge live">Live</span>
-      <h3>Threat Intelligence Dashboard</h3>
-      <p>Real-time data from CISA's Known Exploited Vulnerabilities catalog and recent CVEs, with links to MITRE ATT&CK and OWASP Top 10.</p>
-      <a href="threat-intel.html" style="color:#ff6b6b;">View dashboard &rarr;</a>
-    </div>
-
-    <div class="project-card">
-      <span class="badge soon">Coming Soon</span>
-      <h3>AI Security Assistant</h3>
-      <p>A chatbot to help answer questions while working through lab exercises and interpreting vulnerability data.</p>
-    </div>
-
-    <div class="project-card">
-      <span class="badge live">Live</span>
-      <h3>Secure Account System</h3>
-      <p>Account registration, email one-time-passcode login on every session, and owner-controlled access — built on Supabase with row-level security.</p>
-      <a href="login.html" style="color:#ff6b6b;">Create an account &rarr;</a>
-    </div>
-
-  </section>
-
-  <script src="js/portfolio.js"></script>
-</body>
-</html>
-<section id="architecture" class="container py-5">
-    <h2>Enterprise Infrastructure Topologies</h2>
-    <div class="row">
-        <div class="col-md-4">
-            <div class="card bg-dark text-white p-3">
-                <h5>Zero Trust Micro-Segmentation</h5>
-                <button class="btn btn-outline-info btn-sm mt-2" onclick="openTopologyModal('zta')">Inspect Topology</button>
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand font-monospace text-info" href="index.html">Ehtisham.Iqbal</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#architecture">Architecture</a></li>
+                    <li class="nav-item"><a class="nav-link" href="threat-intel.html">Threat Intel</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
             </div>
         </div>
-    </div>
-</section>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="container py-5 text-center">
+        <h1 class="display-4 fw-bold text-white">Enterprise Infrastructure & Cybersecurity</h1>
+        <p class="lead text-muted">Senior Server Administrator | Zero Trust Architecture | NIST Compliance</p>
+        <a href="#architecture" class="btn btn-outline-info mt-3">Explore Topologies</a>
+    </header>
+
+    <!-- Enterprise Infrastructure Topologies Section -->
+    <section id="architecture" class="container py-5">
+        <h2 class="border-bottom border-secondary pb-2 mb-4">Enterprise Infrastructure Topologies</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card bg-dark text-white p-3 border-secondary">
+                    <h5 class="card-title text-info">Zero Trust Micro-Segmentation</h5>
+                    <p class="card-text text-muted small">NIST SP 800-207 framework alignment and perimeter isolation mapping.</p>
+                    <button class="btn btn-outline-info btn-sm mt-2" onclick="alert('Topology Inspection: Active Zero Trust perimeter verified.')">Inspect Topology</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Secure Transmission Section -->
+    <section id="contact" class="container py-5">
+        <h2 class="border-bottom border-secondary pb-2 mb-4">Secure Communications</h2>
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+                <form id="contact-form" onsubmit="handleContactSubmission(event)">
+                    <div class="mb-3">
+                        <label for="contact-email" class="form-label text-muted">Email address</label>
+                        <input type="email" class="form-control bg-dark text-light border-secondary" id="contact-email" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="contact-msg" class="form-label text-muted">Transmission Message</label>
+                        <textarea class="form-control bg-dark text-light border-secondary" id="contact-msg" rows="3" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-info w-100">Send Secure Transmission</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-center py-4 border-top border-secondary text-muted small">
+        <p class="mb-0">&copy; 2026 Muhammad Ehtisham Iqbal. All rights reserved.</p>
+    </footer>
+
+    <!-- Bootstrap JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom Scripts -->
+    <script type="module" src="js/auth.js"></script>
+    <script src="js/threat-intel.js"></script>
+</body>
+</html>
