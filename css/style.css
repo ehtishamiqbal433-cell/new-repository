@@ -162,3 +162,8 @@ th { background: #f5f5f7; }
 .feed-item a { color: #1a1a2e; font-weight: bold; text-decoration: none; }
 .feed-item a:hover { text-decoration: underline; }
 .feed-item .meta { color: #888; font-size: 0.85rem; margin-top: 0.3rem; }
+
+/* Force global text color to white for high contrast */
+body, p, span, h1, h2, h3, h4, h5, h6, li, a {
+    color: #ffffff !important;
+}
