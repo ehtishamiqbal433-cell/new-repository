@@ -152,31 +152,25 @@ th { background: #f5f5f7; }
 }
 .linkedin-btn:hover { background: #004182; }
 
-/* Threat intel page */
+/* Threat intel page - Custom text & red links */
 .feed-item {
   background: #fff;
   border-radius: 8px;
   padding: 1rem;
   margin-bottom: 0.8rem;
-}
-.feed-item a { color: #1a1a2e; font-weight: bold; text-decoration: none; }
-.feed-item a:hover { text-decoration: underline; }
-.feed-item .meta { color: #888; font-size: 0.85rem; margin-top: 0.3rem; }
-
-/* Threat Intel Text & Link Styling */
-.feed-item {
   color: #000000 !important;
 }
-
-.feed-item a {
-  color: #d64545 !important;
+.feed-item a { 
+  color: #d64545 !important; 
+  font-weight: bold; 
+  text-decoration: none; 
 }
-
-.feed-item a:hover {
-  color: #ff6b6b !important;
-  text-decoration: underline;
+.feed-item a:hover { 
+  color: #ff6b6b !important; 
+  text-decoration: underline; 
 }
-
-.feed-item .meta {
-  color: #555555 !important;
+.feed-item .meta { 
+  color: #444444 !important; 
+  font-size: 0.85rem; 
+  margin-top: 0.3rem; 
 }
