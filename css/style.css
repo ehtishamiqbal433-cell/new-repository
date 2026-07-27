@@ -195,3 +195,15 @@ label,
     color: #ff8787 !important;
     text-decoration: underline;
 }
+
+/* Force section headers to pure white */
+section h1, 
+section h2, 
+section h3, 
+.card h1, 
+.card h2, 
+.card h3,
+#architecture h2,
+#contact h2 {
+    color: #ffffff !important;
+}
