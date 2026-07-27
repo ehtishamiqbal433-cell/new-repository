@@ -179,3 +179,19 @@ th { background: #f5f5f7; }
 .form-label, label {
     color: #ffffff !important;
 }
+
+/* Force all form labels and policy acceptance text to pure white */
+label, 
+.form-label, 
+.policy-box, 
+.policy-box label, 
+.policy-box span, 
+.policy-box a {
+    color: #ffffff !important;
+}
+
+/* Ensure policy link highlights nicely on hover */
+.policy-box a:hover {
+    color: #ff8787 !important;
+    text-decoration: underline;
+}
