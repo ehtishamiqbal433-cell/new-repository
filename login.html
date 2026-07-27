@@ -3,59 +3,51 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sign Up / Log In</title>
+  <title>Supabase Auth Demo</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+
   <div class="wrapper">
 
-    <div class="tabs">
-      <button id="showSignup" class="tab active">Sign Up</button>
-      <button id="showLogin" class="tab">Log In</button>
+    <!-- ===== AUTH VIEW (shown when logged out) ===== -->
+    <div id="authView" class="card">
+      <h1>Welcome</h1>
+      <p class="subtitle">Sign up or log in to continue</p>
+
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="password" id="password" placeholder="Password (min 6 characters)" required>
+
+      <div class="button-row">
+        <button id="signUpBtn">Sign Up</button>
+        <button id="signInBtn" class="secondary">Log In</button>
+      </div>
+
+      <p id="authMessage" class="message"></p>
     </div>
 
-    <!-- ===== SIGN UP ===== -->
-    <div id="signupCard" class="card">
-      <h1>Create Account</h1>
-      <p class="subtitle">Your account will be registered in the database.</p>
+    <!-- ===== APP VIEW (shown when logged in) ===== -->
+    <div id="appView" class="card hidden">
+      <h1>You're in 🎉</h1>
+      <p class="subtitle">Logged in as <span id="userEmail"></span></p>
 
-      <input type="email" id="signupEmail" placeholder="Email" required>
-      <input type="password" id="signupPassword" placeholder="Password (min 6 characters)" required>
-
-      <div class="policy-box">
-        <label>
-          <input type="checkbox" id="policyCheckbox">
-          I have read and accept the <a href="policy.html" target="_blank">Policy Statement</a>
-        </label>
+      <div class="notes-section">
+        <h2>Your Notes</h2>
+        <div class="add-note-row">
+          <input type="text" id="noteInput" placeholder="Write a note...">
+          <button id="addNoteBtn">Add</button>
+        </div>
+        <ul id="notesList"></ul>
       </div>
 
-      <button id="signUpBtn" disabled>Create Account</button>
-      <p id="signupMessage" class="message"></p>
-    </div>
-
-    <!-- ===== LOG IN (OTP) ===== -->
-    <div id="loginCard" class="card hidden">
-      <h1>Log In</h1>
-      <p class="subtitle">A one-time code will be emailed to you every time you log in.</p>
-
-      <div id="loginStep1">
-        <input type="email" id="loginEmail" placeholder="Email" required>
-        <button id="sendCodeBtn">Send Login Code</button>
-      </div>
-
-      <div id="loginStep2" class="hidden">
-        <input type="text" id="otpCode" placeholder="6-digit code from your email" maxlength="6">
-        <button id="verifyCodeBtn">Verify & Log In</button>
-        <button id="resendCodeBtn" class="secondary">Resend Code</button>
-      </div>
-
-      <p id="loginMessage" class="message"></p>
+      <button id="signOutBtn" class="secondary">Log Out</button>
     </div>
 
   </div>
 
+  <!-- Supabase JS client (loaded from CDN) -->
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
   <script src="js/config.js"></script>
-  <script src="js/auth.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
