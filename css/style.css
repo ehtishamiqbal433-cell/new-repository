@@ -207,3 +207,10 @@ section h3,
 #contact h2 {
     color: #ffffff !important;
 }
+
+/* Set policy text color to black or dark tone for light cards */
+.card .policy-box, 
+.card .policy-box label, 
+.card .policy-box span {
+    color: #1a1a2e !important;
+}
